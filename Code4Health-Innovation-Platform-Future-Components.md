@@ -1,0 +1,21 @@
+* IHE / XDS
+* etherCIS
+* Multi tenancy
+* Terminology Server
+* OpenEMPI
+* External 3rd Party APIs
+* Discoverability of existing openEHR resources (archetypes/templates)
+* Archetype Tools / Mapping / Discoverability
+* Identification & Authorisation
+* Keycloak (OAuth2 Provider / Consumer)
+* Keybase.io model for staff identity
+* Master Patient Index
+* User Interface framework
+* Integration technologies
+* Clinical Data Repository
+* Terminology services
+* Workflow services
+* Rules engine
+* Scheduling
+* Business intelligence
+* Clinical content collaboration/authoring tools (openEHR / FHIR etc)
