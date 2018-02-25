@@ -5,8 +5,8 @@ https://github.com/AppertaFoundation/apperta-issues/issues/6
 * Link to External 3rd Party APIs
 
 * Identification & Authorisation Service
-# * Keycloak (OAuth2 Provider / Consumer)
-# * Keybase.io model for staff identity
+ * Keycloak (OAuth2 Provider / Consumer)
+ * Keybase.io model for staff identity
 
 * Master Patient Index/Client Registry Service
 * Human Resource (Staff) Registry Service
@@ -22,5 +22,5 @@ https://github.com/AppertaFoundation/apperta-issues/issues/6
 * Scheduling Service
 * Business intelligence
 * Domain content collaboration/authoring tools (i.e. openEHR/FHIR etc)
-## * Discoverability of existing openEHR resources (archetypes/templates)
-## * Archetype Tools / Mapping / Discoverability
+ * Discoverability of existing openEHR resources (archetypes/templates)
+ * Archetype Tools / Mapping / Discoverability
