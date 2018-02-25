@@ -1,5 +1,4 @@
 This wiki entry is linked to this issue in this repo to facilitate discussion
-
 https://github.com/AppertaFoundation/apperta-issues/issues/6
 
 * IHE / XDS [https://github.com/AppertaFoundation/apperta-issues/issues/3](https://github.com/AppertaFoundation/apperta-issues/issues/3)
