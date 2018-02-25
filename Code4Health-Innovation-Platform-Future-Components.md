@@ -6,6 +6,8 @@ https://github.com/AppertaFoundation/apperta-issues/issues/6
 
 
 
+
+
 * Identification & Authorisation Service
  * Keycloak (OAuth2 Provider / Consumer)
  * Keybase.io model for staff identity
