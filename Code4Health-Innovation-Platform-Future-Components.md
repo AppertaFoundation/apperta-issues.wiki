@@ -2,7 +2,8 @@ This wiki entry is linked to this issue in this repo to facilitate discussion
 https://github.com/AppertaFoundation/apperta-issues/issues/6
 
 * Multi tenancy
-* Link to External 3rd Party APIs
+* Link to External 3rd Party APIs    
+
 
 
 * Identification & Authorisation Service
