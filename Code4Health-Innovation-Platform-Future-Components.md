@@ -4,6 +4,7 @@ https://github.com/AppertaFoundation/apperta-issues/issues/6
 * Multi tenancy
 * Link to External 3rd Party APIs
 
+
 * Identification & Authorisation Service
  * Keycloak (OAuth2 Provider / Consumer)
  * Keybase.io model for staff identity
